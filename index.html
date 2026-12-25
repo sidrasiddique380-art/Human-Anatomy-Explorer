@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Human Anatomy Explorer — Learn the Body Through AR</title>
+  <meta name="description" content="An interactive educational website that teaches human anatomy through 3D models and Augmented Reality hotspots." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">🧬</span>
+        Anatomy Explorer
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="organs.html">Organs Gallery</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">🎓 Web Design II — Interactive Learning Project</span>
+          <h1>Human Anatomy Explorer</h1>
+          <p class="lead">Discover the human body through interactive 3D models and Augmented Reality.</p>
+          <div class="hero-actions">
+            <a href="organs.html" class="btn btn-primary">Explore Organs</a>
+            <a href="quiz.html" class="btn btn-outline">Start Learning</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-orbit"></div>
+          <div class="hero-orbit orbit-2"></div>
+          <div class="hero-core">🧍</div>
+          <span class="hero-chip chip-1">🧠 Brain</span>
+          <span class="hero-chip chip-2">❤️ Heart</span>
+          <span class="hero-chip chip-3">🫁 Lungs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY AR ============ -->
+    <section id="why-ar">
+      <div class="container info-grid">
+        <div class="reveal">
+          <span class="eyebrow">Why AR</span>
+          <h2>Why Learn with Augmented Reality?</h2>
+          <p>Traditional diagrams show anatomy from a single flat angle. Augmented Reality lets students rotate,
+            zoom, and walk around a 3D organ as if it were sitting on their desk, turning abstract textbook
+            concepts into something students can actually explore.</p>
+          <ul class="info-list">
+            <li><span class="dot">1</span> Builds spatial understanding of how organs connect and sit inside the body.</li>
+            <li><span class="dot">2</span> Keeps students engaged longer than static images or text.</li>
+            <li><span class="dot">3</span> Lets learners inspect hidden internal structures via floating hotspots.</li>
+            <li><span class="dot">4</span> Improves memory retention through hands-on, active exploration.</li>
+          </ul>
+        </div>
+        <div class="reveal info-visual">
+          <div class="stat-tile"><strong>10</strong><span>Organs to Explore</span></div>
+          <div class="stat-tile"><strong>40+</strong><span>Interactive Hotspots</span></div>
+          <div class="stat-tile"><strong>10</strong><span>Quiz Questions</span></div>
+          <div class="stat-tile"><strong>360°</strong><span>Model Rotation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LEARNING OBJECTIVES ============ -->
+    <section class="section-alt" id="objectives">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">Learning Objectives</span>
+          <h2>What Students Will Learn</h2>
+          <p>By the end of this experience, students will be comfortable identifying and explaining the body's
+            most important organs.</p>
+        </div>
+        <div class="objectives-grid">
+          <div class="objective-card reveal"><div class="icon">🧬</div><h3>Human Organs</h3><p>Identify major organs and their location inside the body.</p></div>
+          <div class="objective-card reveal"><div class="icon">⚙️</div><h3>Organ Functions</h3><p>Understand what each organ does and why it matters.</p></div>
+          <div class="objective-card reveal"><div class="icon">🩺</div><h3>Body Systems</h3><p>See how organs group into systems that work together.</p></div>
+          <div class="objective-card reveal"><div class="icon">✨</div><h3>Fun Facts</h3><p>Discover surprising, memorable facts about the body.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section id="features">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">Features</span>
+          <h2>Everything You Need to Explore Anatomy</h2>
+          <p>Every tool on this site is built to make anatomy feel hands-on, not memorized.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon">🧊</div>
+            <h3>Interactive 3D Models</h3>
+            <p>Rotate, zoom, and inspect every organ from any angle.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">📱</div>
+            <h3>Augmented Reality Learning</h3>
+            <p>View organs up close in an immersive, AR-style viewer.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">📖</div>
+            <h3>Organ Information</h3>
+            <p>Read function, location, size, and diseases for every organ.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">📍</div>
+            <h3>Interactive Labels</h3>
+            <p>Tap floating hotspots to reveal detailed part-by-part explanations.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">📝</div>
+            <h3>Educational Quiz</h3>
+            <p>Test what you've learned with a 10-question interactive quiz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" style="color:#fff;">
+            <span class="brand-mark" aria-hidden="true">🧬</span> Anatomy Explorer
+          </a>
+          <p>An interactive educational website for learning human anatomy through 3D models and AR.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="organs.html">Organs Gallery</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="about.html">Project Purpose</a></li>
+            <li><a href="organs.html">Body Systems</a></li>
+            <li><a href="quiz.html">Test Your Knowledge</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>anatomy.explorer@student.edu</li>
+            <li>Web Design II Mini Project</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year></span> Human Anatomy Explorer</span>
+        <span>Created for Educational Purposes</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

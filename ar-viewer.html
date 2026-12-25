@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AR Viewer — Human Anatomy Explorer</title>
+  <meta name="description" content="Full-screen interactive 3D AR viewer for a human organ, with clickable educational hotspots." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="ar-page">
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="ar-topbar">
+    <div class="organ-title">
+      <a href="organs.html" class="ar-icon-btn" aria-label="Back to Organs Gallery">←</a>
+      <span id="organ-name">Organ</span>
+      <span class="badge" id="organ-system-badge">System</span>
+    </div>
+    <div class="ar-nav-buttons">
+      <a href="index.html" class="ar-icon-btn" title="Home" aria-label="Home">🏠</a>
+      <a href="organs.html" class="ar-icon-btn" title="Organs Gallery" aria-label="Organs Gallery">🗂️</a>
+      <a id="prev-organ" href="#" class="ar-icon-btn" aria-label="Previous Organ">⟵</a>
+      <a id="next-organ" href="#" class="ar-icon-btn" aria-label="Next Organ">⟶</a>
+    </div>
+  </header>
+
+  <!-- ============ 3D STAGE ============ -->
+  <div class="ar-stage" id="ar-stage">
+    <canvas id="viewer-canvas"></canvas>
+
+    <div class="viewer-loading" id="viewer-loading">
+      <div class="spinner" role="status" aria-label="Loading 3D model"></div>
+      <p>Loading interactive model…</p>
+    </div>
+
+    <div id="hotspot-layer" aria-hidden="false"></div>
+    <div id="popup-layer"></div>
+
+    <p class="ar-hint">🖱️ Drag to rotate · Scroll or pinch to zoom · Tap the glowing dots to learn more</p>
+  </div>
+
+  <!-- ============ INFO SIDEBAR ============ -->
+  <button class="sidebar-toggle" id="sidebar-toggle">📋 Organ Info</button>
+  <aside class="info-sidebar" id="info-sidebar" aria-label="Organ information panel">
+    <h3 style="margin-bottom:1rem;">Organ Details</h3>
+    <div id="sidebar-content"></div>
+  </aside>
+
+  <script src="js/organs-data.js"></script>
+  <script type="module" src="js/three-viewer.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anatomy Quiz — Human Anatomy Explorer</title>
+  <meta name="description" content="Test your knowledge of human anatomy with a 10-question interactive multiple choice quiz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">🧬</span>
+        Anatomy Explorer
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="organs.html">Organs Gallery</a></li>
+        <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Test Yourself</span>
+        <h1>Anatomy Knowledge Quiz</h1>
+        <p>Answer all 10 questions to see how well you know the human body.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="quiz-shell" id="quiz-shell">
+          <div class="quiz-meta">
+            <span>Question <strong id="quiz-current">1</strong> of <span id="quiz-total">10</span></span>
+            <span>Human Anatomy Explorer</span>
+          </div>
+          <div class="quiz-progress"><div class="quiz-progress-bar" id="quiz-progress-bar"></div></div>
+          <div id="quiz-body"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" style="color:#fff;">
+            <span class="brand-mark" aria-hidden="true">🧬</span> Anatomy Explorer
+          </a>
+          <p>An interactive educational website for learning human anatomy through 3D models and AR.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="organs.html">Organs Gallery</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="about.html">Project Purpose</a></li>
+            <li><a href="organs.html">Body Systems</a></li>
+            <li><a href="quiz.html">Test Your Knowledge</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>anatomy.explorer@student.edu</li>
+            <li>Web Design II Mini Project</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year></span> Human Anatomy Explorer</span>
+        <span>Created for Educational Purposes</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/quiz-data.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
